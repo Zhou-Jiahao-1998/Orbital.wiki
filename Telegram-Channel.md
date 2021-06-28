@@ -1,0 +1,1 @@
+Join us in our telegram channel to receive notifications of newly approved events!
