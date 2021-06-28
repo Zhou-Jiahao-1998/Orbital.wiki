@@ -17,5 +17,6 @@
 
 * [Installation](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Installation)
 * [Accessing Database](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Accessing-Database)
+* [Development Guidelines](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Development-Guidelines)
 * [Project Log](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Project-Log)
 * [Test Table](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Test-Table)
