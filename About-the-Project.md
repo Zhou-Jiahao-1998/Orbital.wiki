@@ -58,7 +58,6 @@ Refer to the user [start guide](https://github.com/Zhou-Jiahao-1998/Orbital/wiki
 ### Mid July
 * Integration of workflow (Email notifications of event approval status)
 * Add tag filter
-* Documentation of the design
 * Add seed to generate events for testing
 * User Guide
 * Developer Guide
