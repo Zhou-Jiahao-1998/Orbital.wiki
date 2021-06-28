@@ -23,11 +23,11 @@ Organisations are users who has the following permissions:
 2. View public events
 3. View self-created events
 
-Refer here for sign-up process.
+Refer [here](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/User-Guide---Start#sign-up-flowchart) for sign-up process.
 
 ### Student
 
-Students are users who can only view public events. Refer here for sign-up process.
+Students are users who can only view public events. Refer [here](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/User-Guide---Start#sign-up-flowchart) for sign-up process.
 
 ## Sign-Up Flowchart
 ![Sign-Up Process](https://i.imgur.com/foEyQWZ.jpg)
