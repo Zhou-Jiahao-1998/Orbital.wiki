@@ -22,7 +22,7 @@ Check that you have the following installed, tutorials can be found [here](https
 4. Run `bundle exec rails s` to start local frontend server.
 5. Visit http://localhost:3000/ in any browser.
 
-### Using Seed to Generate Events
+## Using Seed to Generate Events
 
 A seed is provided for developers to generate multiple events at once. This is generally used for testing **page** and **event type** button groups' logic and style. To use it:
 
