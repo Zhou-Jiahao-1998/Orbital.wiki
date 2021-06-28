@@ -1,8 +1,10 @@
 ## Introduction
 
-There are mainly two ways of accessing the database for our web application - **rails console** and **postgresql console**.
+There are mainly two ways of accessing the database for our web application - **rails console** and **postgresql console**. Both do not require a local instance of the server to be running, and works equally well depending on your language of preference.
 
 ### Rails Console
+
+This method relies on Rail's [ActiveRecord](https://guides.rubyonrails.org/active_record_basics.html) interface. For the purpose of testing, the following information should be sufficient.
 
 1. Open up terminal.
 2. Navigate to the project's directory.
