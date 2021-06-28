@@ -87,8 +87,7 @@ Refer to the user [start guide](https://github.com/Zhou-Jiahao-1998/Orbital/wiki
 
 ### Zhou Jiahao
 
-* Hosted To-do list with CRUD functionalities and taggings using react on rails
-* https://jiahaotodolist.herokuapp.com
+* Hosted [To-Do list](https://jiahaotodolist.herokuapp.com) with CRUD functionalities and taggings using react on rails
 * Backend: Ruby on Rails, PostgreSQL
 * Frontend: React, HTML, HTML erb, bootstrap
 * Proficient in Python, Javascript, Java, Git
