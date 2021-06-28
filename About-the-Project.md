@@ -26,11 +26,16 @@ To create a job board for student-led groups and organisations to post volunteer
 * Integration of workflow (Email notifications of event approval status)
 * Add tag filter
 * Documentation of the design
+* Add seed to generate events for testing
 * User Guide
 * Developer Guide
 
 ### Mid August
 * Optimize UI/UX
-* More vigorous testing by getting friends to try out
+  * CSS and design of the user interface
+  * User able to access a specific event page via link and log in (if required)
+  * Add optional poster to event creation for telegram broadcasts
+* More vigorous testing
+  * User testing
+  * Test suites via Jest
 * More detailed documentation of the design
-
