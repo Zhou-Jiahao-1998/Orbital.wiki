@@ -1,0 +1,36 @@
+# Introduction
+
+## Motivation
+
+The Centre for Computing for Social Good & Philanthropy (CCSGP) is a new Centre set up in School of Computing (SoC), NUS since March 2021 to provide opportunities for students to cultivate students’ interest and abilities to advance social good. We want to build something like a job board for CCSGP where organizations can post their requirements/offerings and students who are looking for CIP projects and register their interest to get notifications whenever opportunities arise.
+
+## Aim
+
+To create a job board for student-led groups and organisations to post volunteer opportunities for students and alumni to participate.
+
+## User Stories
+
+1. Prof. Ben: We get requests for volunteers from different charities and NGOs from time to time. I need a platform to handle these requests.
+2. Student groups: we want to reach out to students for volunteer opportunities, but there is no such common platform for us.
+3. External organisations: We need to email the school for such requests and the school takes time to process. This is time consuming and we hope that we can have a more efficient way to do so.
+4. Students: We want to look for good opportunities to volunteer but we do not know where to start. Having a common school platform will help us a lot.
+
+# Project Timeline
+
+### Mid June
+* Email verification for sign up link
+* Separate events page into multiple pages of 10 events
+* Add administrator role and permissions to create new admin accounts
+
+### Mid July
+* Integration of workflow (Email notifications of event approval status)
+* Add tag filter
+* Documentation of the design
+* User Guide
+* Developer Guide
+
+### Mid August
+* Optimize UI/UX
+* More vigorous testing by getting friends to try out
+* More detailed documentation of the design
+
