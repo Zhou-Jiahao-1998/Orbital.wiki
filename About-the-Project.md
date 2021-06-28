@@ -39,3 +39,4 @@ To create a job board for student-led groups and organisations to post volunteer
   * User testing
   * Test suites via Jest
 * More detailed documentation of the design
+  * (Optional) API for event events (Yes, not a typo. Developers to be able to hook into a provided API to configure extra event handlers if needed)
