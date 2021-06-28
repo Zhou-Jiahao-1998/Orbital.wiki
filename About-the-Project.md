@@ -64,6 +64,9 @@ Refer to the user [start guide](https://github.com/Zhou-Jiahao-1998/Orbital/wiki
 
 ### Mid August
 * Optimize UI/UX
+  * Add search/filter bar
+  * Activity log
+  * Add help page
   * CSS and design of the user interface
   * User able to access a specific event page via link and log in (if required)
   * Add optional poster to event creation for telegram broadcasts
