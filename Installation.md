@@ -13,7 +13,7 @@ Check that you have the following installed, tutorials can be found [here](https
 
 - Open up terminal.
 - Run `git clone https://github.com/Zhou-Jiahao-1998/Orbital.git`.
-- Navigate to the "Orbital" directory.
+- Navigate to the project directory.
 - Run `yarn install` and `bundle install`.
 - Run `bundle exec rails s` to start local frontend server.
 
