@@ -38,5 +38,7 @@ To create a job board for student-led groups and organisations to post volunteer
 * More vigorous testing
   * User testing
   * Test suites via Jest
+  * Eslint checkstyle
 * More detailed documentation of the design
+  * TsDoc for methods and fields
   * (Optional) API for event events (Yes, not a typo. Developers to be able to hook into a provided API to configure extra event handlers if needed)
