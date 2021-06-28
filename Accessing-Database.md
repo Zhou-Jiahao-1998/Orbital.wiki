@@ -14,6 +14,8 @@ This method relies on Rail's [ActiveRecord](https://guides.rubyonrails.org/activ
 
 ### PostgreSQL Console
 
+This method relies on basic knowledge of writing SQL statements. Refer [here](https://www.postgresql.org/docs/current/sql.html) for a more accurate documentation of SQL's syntax used by PostgreSQL.
+
 1. Open up terminal.
 2. Run `psql orbital_development`.
 3. Run `\dt` to show tables.
