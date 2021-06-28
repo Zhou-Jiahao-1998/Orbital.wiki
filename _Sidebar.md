@@ -7,3 +7,4 @@
 ## Developer Guide
 
 * [Installation](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Installation)
+* [Accessing Database](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Accessing-Database)
