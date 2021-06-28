@@ -1,1 +1,1 @@
-Welcome to the our Orbital project's wiki! Please refer to the custom _**Content**_ sidebar for a more eye-pleasing layout of content, and feel free to try out the web application deployed on [Heroku](https://ccsgp.herokuapp.com/).
+Welcome to the our Orbital project's wiki! _**Everything**_ about the project can be found here. Please refer to the custom _**Content**_ sidebar for a more eye-pleasing layout of content, and feel free to try out the web application deployed on [Heroku](https://ccsgp.herokuapp.com/).
