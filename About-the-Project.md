@@ -75,6 +75,9 @@ Refer to the user [start guide](https://github.com/Zhou-Jiahao-1998/Orbital/wiki
 * More detailed documentation of the design
   * TsDoc for methods and fields
   * (Optional) API for event events (Yes, not a typo. Developers to be able to hook into a provided API to configure extra event handlers if needed)
+* Enhance webpage security
+  * Look into the use of CanCanCan to restrict http requests
+  * Hide telegram bot token into heroku's database
 
 # Contributors
 
