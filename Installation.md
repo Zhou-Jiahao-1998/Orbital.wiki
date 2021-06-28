@@ -24,7 +24,7 @@ Check that you have the following installed, tutorials can be found [here](https
 
 ### Using Seed to Generate Events
 
-A seed is provided for developers to generate multiple events at once. This is generally used for testing **page** and **event type** button groups. To use it:
+A seed is provided for developers to generate multiple events at once. This is generally used for testing **page** and **event type** button groups' logic and style. To use it:
 
 1. Navigate to the project directory.
 2. Run `rails db:seed`.
