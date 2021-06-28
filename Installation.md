@@ -11,11 +11,11 @@ Check that you have the following installed, tutorials can be found [here](https
 
 ### Cloning a Local Copy
 
-- Open up terminal.
-- Run `git clone https://github.com/Zhou-Jiahao-1998/Orbital.git`.
-- Navigate to the project directory.
-- Run `yarn install` and `bundle install`.
-- Run `bundle exec rails s` to start local frontend server.
+1. Open up terminal.
+2. Run `git clone https://github.com/Zhou-Jiahao-1998/Orbital.git`.
+3. Navigate to the project directory.
+4. Run `yarn install` and `bundle install`.
+5. Run `bundle exec rails s` to start local frontend server.
 
 ### How to access database
 
