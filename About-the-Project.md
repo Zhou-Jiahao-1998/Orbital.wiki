@@ -1,5 +1,13 @@
 # Introduction
 
+### Project Name
+
+CCSPG Job Board
+
+### Proposed Level of Achievement
+
+Apollo 11
+
 ## Motivation
 
 The Centre for Computing for Social Good & Philanthropy (CCSGP) is a new Centre set up in School of Computing (SoC), NUS since March 2021 to provide opportunities for students to cultivate students’ interest and abilities to advance social good. We want to build something like a job board for CCSGP where organizations can post their requirements/offerings and students who are looking for CIP projects and register their interest to get notifications whenever opportunities arise.
