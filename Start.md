@@ -10,7 +10,7 @@ Admin has full access to all features of the web application. This includes:
 2. View public events
 3. View self-created events
 4. View all newly submitted events
-5. Approval/rejection of events
+5. Approval/rejection of events with optional remarks
 6. Granting other users administrative permissions
 
 Administrative permissions can only be granted by an existing admin. User must have a valid account, which can be either an organisation or a student.
