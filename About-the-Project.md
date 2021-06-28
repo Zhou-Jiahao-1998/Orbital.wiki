@@ -8,11 +8,6 @@ CCSPG Job Board
 
 Apollo 11
 
-### Contributors
-
-* Lee Zheng Han
-* Zhou Jiahao
-
 ## Motivation
 
 The Centre for Computing for Social Good & Philanthropy (CCSGP) is a new Centre set up in School of Computing (SoC), NUS since March 2021 to provide opportunities for students to cultivate students’ interest and abilities to advance social good. We want to build something like a job board for CCSGP where organizations can post their requirements/offerings and students who are looking for CIP projects and register their interest to get notifications whenever opportunities arise.
@@ -80,3 +75,21 @@ Refer to the user [start guide](https://github.com/Zhou-Jiahao-1998/Orbital/wiki
 * More detailed documentation of the design
   * TsDoc for methods and fields
   * (Optional) API for event events (Yes, not a typo. Developers to be able to hook into a provided API to configure extra event handlers if needed)
+
+# Contributors
+
+### Lee Zheng Han
+
+* Worked as a graphics library developer in CP3108
+* Frontend: ReactJS, HTML5, WebGL, ThreeJS
+* Proficient in Javascript, Typescript, Java, Git
+* Basic knowledge in CSS, SQL
+
+### Zhou Jiahao
+
+* Hosted To-do list with CRUD functionalities and taggings using react on rails
+* https://jiahaotodolist.herokuapp.com
+* Backend: Ruby on Rails, PostgreSQL
+* Frontend: React, HTML, HTML erb, bootstrap
+* Proficient in Python, Javascript, Java, Git
+* Basic knowledge in Swift, C#, CSS
