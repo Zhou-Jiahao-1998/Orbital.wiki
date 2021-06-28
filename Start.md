@@ -30,4 +30,6 @@ Refer [here](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/User-Guide---Start
 Students are users who can only view public events. Refer [here](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/User-Guide---Start#sign-up-flowchart) for sign-up process.
 
 ## Sign-Up Flowchart
-![Sign-Up Process](https://i.imgur.com/foEyQWZ.jpg)
+<p align="center">
+<img src="https://i.imgur.com/foEyQWZ.jpg"/>
+</p>
