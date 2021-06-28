@@ -17,6 +17,7 @@ Check that you have the following installed, tutorials can be found [here](https
 ### Local Hosting
 
 1. Navigate to the project directory.
-2. Run `yarn install` and `bundle install`.
-3. Run `bundle exec rails s` to start local frontend server.
-4. Visit http://localhost:3000/ in any browser.
+2. Run `yarn install` and `bundle install` to install the relevant node modules and gems.
+3. Run `rails db:migrate` to create database with the required tables.
+4. Run `bundle exec rails s` to start local frontend server.
+5. Visit http://localhost:3000/ in any browser.
