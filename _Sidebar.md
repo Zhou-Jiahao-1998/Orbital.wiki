@@ -1,6 +1,7 @@
 ## Content
 
 * [Home](https://github.com/Zhou-Jiahao-1998/Orbital/wiki)
+* [About the Project](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/About-the-Project)
 
 ### User Guide
 
