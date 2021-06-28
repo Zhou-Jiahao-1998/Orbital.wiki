@@ -77,7 +77,7 @@ Refer to the user [start guide](https://github.com/Zhou-Jiahao-1998/Orbital/wiki
   * (Optional) API for event events (Yes, not a typo. Developers to be able to hook into a provided API to configure extra event handlers if needed)
 * Enhance webpage security
   * Look into the use of [CanCanCan](https://github.com/CanCanCommunity/cancancan) to restrict http requests
-  * Hide telegram bot token into heroku's database
+  * Hide telegram bot token into Heroku's database
 
 # Contributors
 
