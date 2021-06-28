@@ -15,6 +15,31 @@ To create a job board for student-led groups and organisations to post volunteer
 3. External organisations: We need to email the school for such requests and the school takes time to process. This is time consuming and we hope that we can have a more efficient way to do so.
 4. Students: We want to look for good opportunities to volunteer but we do not know where to start. Having a common school platform will help us a lot.
 
+# Features
+A common job board for every user account to see. Accounts for the organisations to submit their requests for events. Admin accounts to oversee all the submissions from the registered organisations.
+
+* Common job board
+  * View all available events
+  * View individual event with details
+  * Sign up for the event using the link provided by the organisation
+  * Search for the event with names and tags
+  * Filter the events (e.g. tags, date)
+
+* Normal user account
+  * Sign up using email
+  * View all events by the users
+  * Submit new events for approval
+  * Update the event
+  * Receive outcome of the request with email
+
+* Admin account
+  * Manage all events
+  * Approve/reject requests from normal users
+  * Remove posting
+  * Receive notification for pending events via email
+
+Refer to the user [start guide](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Start) and [event workflow](https://github.com/Zhou-Jiahao-1998/Orbital/wiki/Event-Workflow) for more information.
+
 # Project Timeline
 
 ### Mid June
