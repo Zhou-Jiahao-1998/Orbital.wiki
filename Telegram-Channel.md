@@ -1,1 +1,1 @@
-Join us in our telegram channel to receive notifications of newly approved events!
+Join us in our (telegram channel)[https://t.me/joinchat/T-Bu7xAoo3w1MjA9] to receive notifications of newly approved events!
