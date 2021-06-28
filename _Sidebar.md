@@ -1,4 +1,4 @@
-## Custom Sidebar
+## Content
 
 ### User Guide
 
