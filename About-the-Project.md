@@ -18,10 +18,10 @@ To create a job board for student-led groups and organisations to post volunteer
 
 ## User Stories
 
-1. Prof. Ben: We get requests for volunteers from different charities and NGOs from time to time. I need a platform to handle these requests.
-2. Student groups: we want to reach out to students for volunteer opportunities, but there is no such common platform for us.
-3. External organisations: We need to email the school for such requests and the school takes time to process. This is time consuming and we hope that we can have a more efficient way to do so.
-4. Students: We want to look for good opportunities to volunteer but we do not know where to start. Having a common school platform will help us a lot.
+1. Prof. Ben: As the director of CCSGP, I want a platform to handle all the requests from different charities and NGOs so that I can easily provide our students the information they need.
+2. Student groups: As a student leader, I want a common platform in school so that I can easily reach out to students for volunteer opportunities.
+3. External organisations: As an external organises, I need an efficient way to reach out to students so that we can plan and provide more volunteering opportunities.
+4. Students: As a student interested in volunteering, I want to look for good opportunities to volunteer in a common platform so that we can easily find and compare credible volunteering opportunities.
 
 # Features
 A common job board for every user account to see. Accounts for the organisations to submit their requests for events. Admin accounts to oversee all the submissions from the registered organisations.
